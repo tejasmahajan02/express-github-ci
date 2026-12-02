@@ -1,0 +1,17 @@
+{
+  "name": "express-github-ci",
+  "version": "1.0.0",
+  "description": "**Description:** Learning how to set up Continuous Integration (CI) using GitHub Actions for a Node.js Express server. Automate testing and checks whenever code is pushed to GitHub or a pull request is created.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start" : "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
